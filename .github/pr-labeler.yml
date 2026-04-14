@@ -1,0 +1,6 @@
+# Branch name patterns (regex) and corresponding labels
+feature/.*: feature
+fix/.*: bug
+hotfix/.*: hotfix
+chore/.*: chore
+story/.*: story
